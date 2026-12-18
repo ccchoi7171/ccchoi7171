@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="180" viewBox="0 0 412 180" role="img" aria-labelledby="title desc">
+  <title id="title">Most Used Languages</title>
+  <desc id="desc">Python 100%</desc>
+  <style>
+    text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#183b5c;font-variant-numeric:tabular-nums}
+    .surface {fill:#f6fbff;stroke:#cce3f6} .accent {fill:#306d9e} .muted {fill:#536f87}
+    .line {stroke:#4084b8;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
+    .tag,.cloud {fill:#e1f1ff} .glint {fill:#8fc7ec} .track {stroke:#e1f0fd}
+    @media (prefers-color-scheme:dark) {
+      text {fill:#e1efff} .surface {fill:#102031;stroke:#2c475f} .muted {fill:#a6bed3}
+      .accent {fill:#a0d6ff} .line {stroke:#78baec} .tag,.cloud {fill:#1b3954} .glint {fill:#70b9ef} .track {stroke:#23445e}
+    }
+  </style>
+  <rect x="3.5" y="3.5" width="405" height="173" rx="15" class="surface"/>
+  <g class="line" transform="translate(23 19)"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></g>
+  <text x="55" y="36" font-size="17.5" font-weight="650">Most Used Languages</text>
+  <path class="cloud" d="M316 41q1-7 9-7c3-8 9-9 15-7 7-17 27-13 29 3q14-2 15 11Z"/><path class="glint" d="M311 12q1 7 7 7-6 0-7 7-1-7-7-7 6 0 7-7M378 8q1 5 5 5-4 0-5 5-1-5-5-5 4 0 5-5"/>
+  <circle cx="86" cy="108" r="42" fill="none" class="track" stroke-width="12"/>
+  <circle cx="86" cy="108" r="42" fill="none" stroke="#4295d2" stroke-width="12" pathLength="100" stroke-dasharray="100.000000 0.000000" stroke-dashoffset="0.000000" transform="rotate(-90 86 108)"/>
+  <text x="86" y="114" font-size="19" font-weight="700" text-anchor="middle">100%</text>
+  <circle cx="166" cy="96" r="5" fill="#4295d2"/><text x="180" y="102" font-size="19" font-weight="650">Python</text>
+  <text x="161" y="128" class="muted" font-size="13.5">Share of public code</text>
+</svg>

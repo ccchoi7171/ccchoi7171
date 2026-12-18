@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 80" width="854" height="80" aria-hidden="true">
+  <style>
+    @keyframes drift-far { to { transform: translateX(624px) } }
+    @keyframes drift-mid { to { transform: translateX(564px) } }
+    @keyframes drift-near { to { transform: translateX(528px) } }
+    @media (prefers-reduced-motion: no-preference) {
+      .far { animation: drift-far 13.5s linear infinite }
+      .mid { animation: drift-mid 8.6s linear infinite }
+      .near { animation: drift-near 10.8s linear infinite }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1">
+      <stop stop-color="#8bc8f9"/><stop offset=".55" stop-color="#aedbfd"/><stop offset="1" stop-color="#c9e9ff"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" x2="1">
+      <stop stop-color="#60abe8"/><stop offset=".52" stop-color="#a0d7ff"/><stop offset="1" stop-color="#80c4f5"/>
+    </linearGradient>
+    <clipPath id="round">
+      <rect width="854" height="80" rx="13"/>
+    </clipPath>
+    <clipPath id="far">
+      <path class="far" d="M-668 22c104 -21.3 208 -21.3 312 0 104 21.3 208 21.3 312 0c104 -21.3 208 -21.3 312 0 104 21.3 208 21.3 312 0c104 -21.3 208 -21.3 312 0 104 21.3 208 21.3 312 0V80H-668Z"/>
+    </clipPath>
+    <clipPath id="mid">
+      <path class="mid" d="M-574 33c94 -21.3 188 -21.3 282 0 94 21.3 188 21.3 282 0c94 -21.3 188 -21.3 282 0 94 21.3 188 21.3 282 0c94 -21.3 188 -21.3 282 0 94 21.3 188 21.3 282 0V80H-574Z"/>
+    </clipPath>
+    <clipPath id="near">
+      <path class="near" d="M-564 43c88 -21.3 176 -21.3 264 0 88 21.3 176 21.3 264 0c88 -21.3 176 -21.3 264 0 88 21.3 176 21.3 264 0c88 -21.3 176 -21.3 264 0 88 21.3 176 21.3 264 0V80H-564Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="854" height="80" fill="url(#wave)" opacity=".26" clip-path="url(#far)"/>
+    <rect width="854" height="80" fill="url(#sky)" opacity=".65" clip-path="url(#mid)"/>
+    <rect width="854" height="80" fill="url(#sky)" clip-path="url(#near)"/>
+    <path transform="translate(0 18)" fill="#fff" d="M108 34Q109 41 115 42Q109 43 108 50Q107 43 101 42Q107 41 108 34ZM124 30Q124.5 34 128 34.5Q124.5 35 124 39Q123.5 35 120 34.5Q123.5 34 124 30ZM702 42Q703 47 707 48Q703 49 702 54Q701 49 697 48Q701 47 702 42Z"/>
+  </g>
+</svg>
