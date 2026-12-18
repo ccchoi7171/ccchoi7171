@@ -1,6 +1,6 @@
 <p>
   <img src="https://raw.githubusercontent.com/ccchoi7171/ccchoi7171/media/header.svg" width="100%" align="top" alt="Changsu Choi" />
-  <a href="https://giphy.com/stickers/SpiderManMovie-spiderman-spidey-spider-man-brand-new-day-HuXQkmKYZ4c7pZV0OS"><img align="right" src="https://raw.githubusercontent.com/ccchoi7171/ccchoi7171/media/nap.gif" width="64" height="64" alt="Spider-Man asleep in a web hammock" /></a>
+  <a href="https://giphy.com/stickers/SpiderManMovie-spiderman-spidey-spider-man-brand-new-day-HuXQkmKYZ4c7pZV0OS"><img align="right" src="https://raw.githubusercontent.com/ccchoi7171/ccchoi7171/media/nap.gif" width="64" alt="Spider-Man asleep in a web hammock" /></a>
 </p>
 
 ## <img src="https://raw.githubusercontent.com/ccchoi7171/ccchoi7171/media/about.svg" width="24" alt="" /> About me
