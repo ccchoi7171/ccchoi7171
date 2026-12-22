@@ -16,9 +16,9 @@
   <text x="55" y="36" font-size="17.5" font-weight="650">Most Used Languages</text>
   <path class="cloud" d="M316 41q1-7 9-7c3-8 9-9 15-7 7-17 27-13 29 3q14-2 15 11Z"/><path class="glint" d="M311 12q1 7 7 7-6 0-7 7-1-7-7-7 6 0 7-7M378 8q1 5 5 5-4 0-5 5-1-5-5-5 4 0 5-5"/>
   <circle cx="86" cy="108" r="42" fill="none" class="track" stroke-width="12"/>
-  <circle cx="86" cy="108" r="42" fill="none" stroke="#4295d2" stroke-width="12" pathLength="100" stroke-dasharray="99.944219 0.055781" stroke-dashoffset="0.000000" transform="rotate(-90 86 108)"/>
+  <circle cx="86" cy="108" r="42" fill="none" stroke="#4295d2" stroke-width="12" pathLength="100" stroke-dasharray="99.947106 0.052894" stroke-dashoffset="0.000000" transform="rotate(-90 86 108)"/>
   <circle cx="158" cy="95.0" r="4" fill="#4295d2"/><text x="170" y="100.0" font-size="13.5">Python</text><text x="382" y="100.0" text-anchor="end" font-weight="600" font-size="13.5">99.9%</text>
-  <circle cx="86" cy="108" r="42" fill="none" stroke="#80c8bc" stroke-width="12" pathLength="100" stroke-dasharray="0.055781 99.944219" stroke-dashoffset="-99.944219" transform="rotate(-90 86 108)"/>
+  <circle cx="86" cy="108" r="42" fill="none" stroke="#80c8bc" stroke-width="12" pathLength="100" stroke-dasharray="0.052894 99.947106" stroke-dashoffset="-99.947106" transform="rotate(-90 86 108)"/>
   <circle cx="158" cy="121.0" r="4" fill="#80c8bc"/><text x="170" y="126.0" font-size="13.5">Shell</text><text x="382" y="126.0" text-anchor="end" font-weight="600" font-size="13.5">&lt;0.1%</text>
   <path class="line" stroke-width="2" transform="translate(74 96)" d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/>
 </svg>
